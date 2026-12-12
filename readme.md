@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=900&color=50FA7B&center=true&vCenter=true&width=700&height=50&lines=Harish+Annavisamy;Bug+Hunter+%E2%80%A2+Security+Researcher;Crypto+%E2%80%A2+Low-level+%E2%80%A2+Web3" alt="Harish Annavisamy" />
 
-`NIT Trichy` · `breaking things to understand them`
+`NIT Trichy`
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=googlechrome&logoColor=50FA7B)](https://jackuruvi99.github.io/Portfolio-site-/)
 [![GitHub](https://img.shields.io/github/followers/JACKURUVI99?style=flat-square&logo=github&label=Followers&labelColor=0D1117&color=50FA7B)](https://github.com/JACKURUVI99)
